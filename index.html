@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Input en HTML</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #a7c7e7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            max-width: 700px;
+            margin: auto;
+            border-radius: 5px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 6px;
+            margin-bottom: 5px;
+        }
+
+        input[type="checkbox"], input[type="radio"] {
+            width: auto;
+        }
+
+        small {
+            color: gray;
+            font-size: 12px;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .buttons input {
+            width: auto;
+            padding: 8px 15px;
+            margin: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Tipos de Input en HTML</h1>
+
+    <form>
+
+        <div class="input-group">
+            <label>Texto (text)</label>
+            <input type="text" placeholder="Ingresa texto">
+            <small>Permite ingresar texto simple.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Contraseña (password)</label>
+            <input type="password" placeholder="Contraseña">
+            <small>Oculta los caracteres ingresados.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Email (email)</label>
+            <input type="email" placeholder="correo@ejemplo.com">
+            <small>Valida formato de correo electrónico.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Número (number)</label>
+            <input type="number">
+            <small>Permite solo números.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Teléfono (tel)</label>
+            <input type="tel" placeholder="0999999999">
+            <small>Campo para números telefónicos.</small>
+        </div>
+
+        <div class="input-group">
+            <label>URL (url)</label>
+            <input type="url" placeholder="https://">
+            <small>Valida direcciones web.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Fecha (date)</label>
+            <input type="date">
+            <small>Permite seleccionar una fecha.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Hora (time)</label>
+            <input type="time">
+            <small>Permite seleccionar hora.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Color (color)</label>
+            <input type="color">
+            <small>Selector de color.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Archivo (file)</label>
+            <input type="file">
+            <small>Permite subir archivos.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Rango (range)</label>
+            <input type="range">
+            <small>Selector deslizante.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Checkbox (checkbox)</label>
+            <input type="checkbox"> Acepto términos
+            <small>Permite seleccionar opciones múltiples.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Radio (radio)</label>
+            <input type="radio" name="genero"> Masculino
+            <input type="radio" name="genero"> Femenino
+            <small>Permite seleccionar una opción.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Búsqueda (search)</label>
+            <input type="search" placeholder="Buscar...">
+            <small>Campo de búsqueda.</small>
+        </div>
+
+        <div class="input-group">
+            <label>Oculto (hidden)</label>
+            <input type="hidden" value="valor oculto">
+            <small>No visible para el usuario.</small>
+        </div>
+
+        <div class="buttons">
+            <input type="button" value="Botón">
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpiar">
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
+
